@@ -1,0 +1,9 @@
+Houdini AI Assistant — Commercial License
+
+Copyright (c) 2026 dairycowcat. All rights reserved.
+Support: dairycowcat@gmail.com
+
+- Indie / Personal License: Valid for 1 individual user — 1 active workstation at a time (transferable anytime via Settings -> License -> Deactivate this PC).
+- Studio / Team License: Requires one seat per active artist workstation.
+- Redistribution, resale, or sharing of this package or license keys outside your authorized seats is prohibited.
+- Cloud AI provider accounts/API keys (AGY, Codex, Claude) are separate third-party services; Local LLM runs locally at no additional cost.
