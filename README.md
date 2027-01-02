@@ -4,7 +4,7 @@
 
 **A production-minded AI copilot built inside SideFX Houdini 22 to clear technical obstacles, debug cook issues, accelerate VEX coding, and cut repetitive setup work.**
 
-SideFX Houdini 22 · Windows & Linux · 4 AI Providers · FX Houdini MCP · **Author:** `dairycowcat` · **[Get License / 7-Day Free Trial](https://dairycowcat.gumroad.com/l/houdini-ai-assistant)**
+SideFX Houdini 22 · Windows & Linux · 4 AI Providers · FX Houdini MCP · **Author:** `dairycowcat` · **[Download 7-Day Free Trial](https://github.com/dairycowcat/houdini-ai-assistant-release/releases/latest)** · **[Buy License](https://dairycowcat.gumroad.com/l/houdini-ai-assistant)**
 
 ---
 
@@ -47,7 +47,7 @@ Spend less time fighting syntax errors, hunting down wiring bugs, or plumbing re
 
 ## 3-Step Install (Houdini 22 · Windows & Linux)
 
-1. **Extract** `Houdini-AI-Assistant-Portable-v1.0.0.zip` and close Houdini.
+1. **Download & Extract** [Houdini-AI-Assistant-Portable-v1.0.0.zip](https://github.com/dairycowcat/houdini-ai-assistant-release/releases/latest) and close Houdini.
 2. **Run Setup GUI:** double-click `install-houdini-ai-assistant_win.bat` (Windows) or run `bash install-houdini-ai-assistant_linux.sh` (Linux, no `sudo`).
 3. **Launch:** Open Houdini → **`FX Assistant`** shelf → **AI Assistant**.
 
